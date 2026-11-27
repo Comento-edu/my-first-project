@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 업로드 테스트</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:"Malgun Gothic",-apple-system,sans-serif;background:linear-gradient(120deg,#132177,#5c4b79 55%,#ffaa78);color:#fff;text-align:center}
+  main{padding:32px}
+  h1{font-size:clamp(28px,6vw,48px);margin:0 0 12px}
+  p{font-size:18px;margin:6px 0;opacity:.9}
+  button{margin-top:22px;font:inherit;font-weight:700;padding:12px 26px;border:0;border-radius:12px;background:#fff;color:#132177;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+  <h1>GitHub 업로드 성공!</h1>
+  <p>이 페이지가 보인다면 파일이 정상적으로 올라간 것입니다.</p>
+  <p id="msg">버튼을 눌러 보세요.</p>
+  <button type="button" onclick="document.getElementById('msg').textContent='동작도 정상입니다. ('+new Date().toLocaleTimeString('ko-KR')+')'">동작 확인</button>
+</main>
+</body>
+</html>
